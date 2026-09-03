@@ -21,3 +21,16 @@ Författarfonden vill ha resultatet som csv-fil med semikolon som avgränsare.
 
 <img width="292" height="179" alt="image" src="https://github.com/user-attachments/assets/bc447843-7e66-489a-916d-0d9143f71a1d" />
 
+# Nyckeltal för samlingar - Bibliotek Mellansjö
+
+### [Nyttjandegrad](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/Nyttjandegrad.sql)
+Nyttjandegrad=Lån per exemplar under det senaste året.
+
+### [Diverse medelvärden](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/Diverse%20medelv%C3%A4rden.sql)
+Säger förhoppningsvis något om hur aktuellt, använt och slitet beståndet är.
+
+### [Förändringar av beståndet](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/F%C3%B6r%C3%A4ndringar%20av%20best%C3%A5ndet.sql)
+Antal nyförvärv och gallringar under det senaste året.
+
+### [Hyllvärmare och utlånade exemplar](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/Hyllv%C3%A4rmare%20och%20utl%C3%A5nade%20exemplar.sql)
+Bibliotek Mellansjös medieplan säger att böcker ska gallras eller magasineras om de inte har varit utlånade på tre år - siffran i den kolumnen visar alltså hur mycket som blir kvar om man följer det som planen säger.
