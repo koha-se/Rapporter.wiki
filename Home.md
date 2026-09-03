@@ -34,3 +34,11 @@ Antal nyförvärv och gallringar under det senaste året.
 
 ### [Hyllvärmare och utlånade exemplar](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/Hyllv%C3%A4rmare%20och%20utl%C3%A5nade%20exemplar.sql)
 Bibliotek Mellansjös medieplan säger att böcker ska gallras eller magasineras om de inte har varit utlånade på tre år - siffran i den kolumnen visar alltså hur mycket som blir kvar om man följer det som planen säger.
+
+# Låntagarrörlighet
+
+### [Låntagarrörlighet](https://github.com/koha-se/Rapporter/blob/main/L%C3%A5ntagarr%C3%B6rlighet/L%C3%A5ntagarr%C3%B6rlighet.sql)
+Hur många låntagare använder andra bibliotek än sitt hembibliotek, och hur många lån gör de?
+
+### [Låntagarrörlighet med postnummer](https://github.com/koha-se/Rapporter/blob/main/L%C3%A5ntagarr%C3%B6rlighet/L%C3%A5ntagarr%C3%B6rlighet%20med%20postnummer.sql)
+Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka områden man täcker in.
