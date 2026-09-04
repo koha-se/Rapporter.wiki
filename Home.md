@@ -42,3 +42,15 @@ Hur många låntagare använder andra bibliotek än sitt hembibliotek, och hur m
 
 ### [Låntagarrörlighet med postnummer](https://github.com/koha-se/Rapporter/blob/main/L%C3%A5ntagarr%C3%B6rlighet/L%C3%A5ntagarr%C3%B6rlighet%20med%20postnummer.sql)
 Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka områden man täcker in.
+
+# Cirkulation - Stockholms universitetsbibliotek
+
+### [Antal lån via utlåningsmaskin](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20l%C3%A5n%20via%20utl%C3%A5ningsmaskin.sql)
+
+### [Material under transport](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20under%20transport.sql)
+
+### [Utlån, Omlån och Återlämning](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Utl%C3%A5n%2C%20Oml%C3%A5n%20och%20%C3%85terl%C3%A4mning.sql)
+
+### [Material utlånat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20utl%C3%A5nat%20mellan%20vissa%20datum.sql)
+
+### [Återlämnad per timme, dag, månad, år](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/%C3%85terl%C3%A4mnad%20per%20timme%2C%20dag%2C%20m%C3%A5nad%2C%20%C3%A5r.sql)
