@@ -46,6 +46,7 @@ Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka om
 # Cirkulation - Stockholms universitetsbibliotek
 
 ### [Antal lån via utlåningsmaskin](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20l%C3%A5n%20via%20utl%C3%A5ningsmaskin.sql)
+Kräver att man har aktiverat [loggning för cirkulation](https://koha-community.org/manual/latest/en/html/logspreferences.html#issuelog). 
 
 ### [Material under transport](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20under%20transport.sql)
 
@@ -54,3 +55,9 @@ Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka om
 ### [Material utlånat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20utl%C3%A5nat%20mellan%20vissa%20datum.sql)
 
 ### [Återlämnad per timme, dag, månad, år](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/%C3%85terl%C3%A4mnad%20per%20timme%2C%20dag%2C%20m%C3%A5nad%2C%20%C3%A5r.sql)
+
+### [Antal utlån per år av böcker på svenska](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20utl%C3%A5n%20per%20%C3%A5r%20av%20b%C3%B6cker%20p%C3%A5%20svenska.sql)
+Väldigt tung och långsam fråga!
+
+### [Antal utlån per år av böcker på nationella minoritetsspråk](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20utl%C3%A5n%20per%20%C3%A5r%20av%20b%C3%B6cker%20p%C3%A5%20nationella%20minoritetsspr%C3%A5k.sql)
+Väldigt tung och långsam fråga!
