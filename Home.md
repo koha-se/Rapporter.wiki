@@ -7,19 +7,22 @@ På den [internationella Wiki-sidan](https://wiki.koha-community.org/wiki/SQL_Re
 
 # Författarfonden
 
+Författarfonden har skapat script för vidarebearbetning av resultatet från de här rapporterna - så det är smidigt för fonden om alla Koha-bibliotek kör dessa rapporter. Författarfonden vill ha resultatet som csv-fil med semikolon som avgränsare.
+
+<img width="292" height="179" alt="image" src="https://github.com/user-attachments/assets/bc447843-7e66-489a-916d-0d9143f71a1d" />
+
+> [!IMPORTANT]
+> Ett par saker att kontrollera under [Koha to Marc mapping](https://koha-community.org/manual/latest/en/html/administration.html#koha-to-marc-mapping) innan ni kör rapporterna: 
+> - biblioitems.editionstatement ska vara knutet till Marcfält 250$a
+> - biblio.copyrightdate ska vara knutet till Marcfälten 260$c och 264$c
+
+
+
+
+
 ### [Rapport #1 - Författarfonden, antal utlån](https://github.com/koha-se/Rapporter/blob/main/F%C3%B6rfattarfonden/F%C3%B6rfattarfonden%2C%20antal%20utl%C3%A5n.sql)
 
 ### [Rapport #2 - Författarfonden, antal referensexemplar](https://github.com/koha-se/Rapporter/blob/main/F%C3%B6rfattarfonden/F%C3%B6rfattarfonden%2C%20antal%20referensexemplar.sql)
-
-Författarfonden har skapat script för vidarebearbetning av resultatet från de här rapporterna - så det är smidigt för fonden om alla Koha-bibliotek kör dessa rapporter.
-
-Ett par saker att kontrollera innan ni kör rapporterna under "Koha to Marc mapping": 
-- biblioitems.editionstatement ska vara knutet till Marcfält 250$a
-- biblio.copyrightdate ska vara knutet till Marcfälten 260$c och 264$c
-
-Författarfonden vill ha resultatet som csv-fil med semikolon som avgränsare.
-
-<img width="292" height="179" alt="image" src="https://github.com/user-attachments/assets/bc447843-7e66-489a-916d-0d9143f71a1d" />
 
 # Nyckeltal för samlingar - Bibliotek Mellansjö
 
@@ -46,7 +49,9 @@ Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka om
 # Cirkulation - Stockholms universitetsbibliotek
 
 ### [Antal lån via utlåningsmaskin](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20l%C3%A5n%20via%20utl%C3%A5ningsmaskin.sql)
-Kräver att man har aktiverat [loggning för cirkulation](https://koha-community.org/manual/latest/en/html/logspreferences.html#issuelog). 
+> [!IMPORTANT]
+> Kräver att man har aktiverat [loggning för cirkulation](https://koha-community.org/manual/latest/en/html/logspreferences.html#issuelog). 
+
 
 ### [Material under transport](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20under%20transport.sql)
 
@@ -61,3 +66,18 @@ Väldigt tung och långsam fråga!
 
 ### [Antal utlån per år av böcker på nationella minoritetsspråk](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20utl%C3%A5n%20per%20%C3%A5r%20av%20b%C3%B6cker%20p%C3%A5%20nationella%20minoritetsspr%C3%A5k.sql)
 Väldigt tung och långsam fråga!
+
+# Samlingar - Stockholms universitetsbibliotek
+
+> [!NOTE]
+> Du kan behöva ändra frågorna utifrån egna behov. Exempelvis: LibrisID - strängen funkar om man har LibrisID i 035. Har man LibrisID i 001 behöver man ändra samt då också ta bort: `and contains(text(), "LIBRIS")`
+
+### [Bestånd utifrån DDK](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Best%C3%A5nd%20utifr%C3%A5n%20DDK.sql)
+
+### [Bestånd utifrån SAB](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Best%C3%A5nd%20utifr%C3%A5n%20SAB.sql)
+
+### [Lista över bestånd](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Lista%20%C3%B6ver%20best%C3%A5nd.sql)
+
+### [Material anskaffat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Material%20anskaffat%20mellan%20vissa%20datum.sql)
+
+### [Material utlånat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Material%20utl%C3%A5nat%20mellan%20vissa%20datum.sql)
