@@ -70,7 +70,7 @@ Väldigt tung och långsam fråga!
 # Samlingar - Stockholms universitetsbibliotek
 
 > [!NOTE]
-> Du kan behöva ändra frågorna utifrån egna behov. Exempelvis: LibrisID - strängen funkar om man har LibrisID i 035. Har man LibrisID i 001 behöver man ändra samt då också ta bort: `and contains(text(), "LIBRIS")`
+> Man kan behöva ändra frågorna utifrån egna behov. Exempelvis: LibrisID - strängen funkar om man har LibrisID i 035. Har man LibrisID i 001 behöver man ändra samt då också ta bort: `and contains(text(), "LIBRIS")`
 
 ### [Bestånd utifrån DDK](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Best%C3%A5nd%20utifr%C3%A5n%20DDK.sql)
 
@@ -81,3 +81,66 @@ Väldigt tung och långsam fråga!
 ### [Material anskaffat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Material%20anskaffat%20mellan%20vissa%20datum.sql)
 
 ### [Material utlånat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Material%20utl%C3%A5nat%20mellan%20vissa%20datum.sql)
+
+# Rapporter som behöver anpassas innan man kan använda dem
+
+> [!WARNING]
+> Rapporterna i detta avsnitt innehåller hårdkodade värden som kan vara unika för det bibliotek som skrivit rapporten. Om man klistrar in dem i sin Koha-installation utan att redigera dem kommer man förmodligen få märkliga resultat. 
+> 
+> Man kan använda dessa rapporter som inspiration eller redigera dem så att de fungerar i ens egen Koha-installation.
+
+### [Framtagningslista](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Musik%20och%20teaterbiblioteket/Framtagningslista.sql) (Musik och teaterbiblioteket)
+
+### [Aktiva låntagare](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Musik%20och%20teaterbiblioteket/Aktiva%20l%C3%A5ntagare.sql) (Musik och teaterbiblioteket)
+
+### [Registrerade låntagare](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Musik%20och%20teaterbiblioteket/Registrerade%20l%C3%A5ntagare.sql) (Musik och teaterbiblioteket)
+
+### [Nya låntagare](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Musik%20och%20teaterbiblioteket/Nya%20l%C3%A5ntagare.sql) (Musik och teaterbiblioteket)
+
+### [Lån fördelat på län](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Musik%20och%20teaterbiblioteket/L%C3%A5n%20f%C3%B6rdelat%20p%C3%A5%20l%C3%A4n.sql) (Musik och teaterbiblioteket)
+
+### [Gallringslista](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/Gallringslista.sql) (Bibliotek Mellansjö)
+
+### KB-statistik (Bibliotek Mellansjö)
+> [!NOTE]
+> Bibliotek Mellansjö har 42 bibliotek som ska redovisa kommunvis av de åtta kommunerna. För att slippa köra alla rapporter 42 gånger och sedan summera resultaten har vi skapat auktoriserade värden för kommuner.
+> 
+> Först behöver man skapa grupper av bibliotek. Det gör man under [Administration > Biblioteksgrupper](https://koha-community.org/manual/latest/en/html/administration.html#library-groups).
+> 
+> När det finns färdiga grupper kan man köra denna rapport: `SELECT parent_id, title, description, branchcode FROM library_groups ORDER BY parent_id`. Notera hur siffrorna i första kolumnen hör ihop med biblioteksgrupperna: 24 för biblioteken i Gullspångs kommun 28 för biblioteket i Hjo kommun 45 för biblioteken i Karlsborgs kommun och så vidare.
+> 
+> Gå sedan in på [Administration > Auktoriserade värden > Ny kategori](https://koha-community.org/manual/latest/en/html/administration.html#adding-new-authorized-values) och döp den nya kategorin till ”librarygroupsparentid”. Klicka sedan på ”Nytt auktoriserat värde för librarygroupsparentid”. Lägg in siffrorna du fick ovan för de olika kommunerna som auktoriserat värde och kommunnamnet som beskrivning.
+> 
+> Nedan finns rapporter som använder detta auktoriserade värde för att gruppera statistiken kommunvis, samt rapporter som inte gör någon grupperering av resultatet. 
+
+* [Fråga 10, Fysiskt bestånd](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2010%2C%20Fysiskt%20best%C3%A5nd.sql)
+* [Fråga 10, Fysiskt bestånd - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2010%2C%20Fysiskt%20best%C3%A5nd.sql)
+* [Fråga 10, Fysiskt bestånd - krångligare version](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2010%2C%20Fysiskt%20best%C3%A5nd%20-%20kr%C3%A5ngligare%20version.sql)
+
+* [Fråga 10, Fysiskt nyförvärv](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2010%2C%20Fysiskt%20nyf%C3%B6rv%C3%A4rv.sql)
+* [Fråga 10, Fysiskt nyförvärv - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2010%2C%20Fysiskt%20nyf%C3%B6rv%C3%A4rv.sql)
+
+* [Fråga 10, Tidskrifter](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2010%2C%20Tidskrifter.sql)
+* [Fråga 10, Tidskrifter - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2010%2C%20Tidskrifter.sql)
+
+* [Fråga 11, Olika bestånd - skönlitteratur genom hyllsignum](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2011%2C%20Olika%20best%C3%A5nd%20-%20sk%C3%B6nlitteratur%20genom%20hyllsignum.sql)
+* [Fråga 11, Olika bestånd - skönlitteratur genom placering](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2011%2C%20Olika%20best%C3%A5nd%20-%20sk%C3%B6nlitteratur%20genom%20placering.sql)
+* [Fråga 11, Olika bestånd - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2011%2C%20Olika%20best%C3%A5nd.sql)
+
+* [Fråga 11, Olika nyförvärv](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2011%2C%20Olika%20nyf%C3%B6rv%C3%A4rv.sql)
+* [Fråga 11, Olika nyförvärv - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2011%2C%20Olika%20nyf%C3%B6rv%C3%A4rv.sql)
+
+* [Fråga 11, Olika utlån](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2011%2C%20Olika%20utl%C3%A5n.sql)
+* [Fråga 11, Olika utlån - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2011%2C%20Olika%20utl%C3%A5n.sql)
+
+* [Fråga 12, Frågor om språk](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2012%2C%20Fr%C3%A5gor%20om%20spr%C3%A5k.sql)
+* [Fråga 12, Frågor om språk - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2012%2C%20Fr%C3%A5gor%20om%20spr%C3%A5k.sql)
+
+* [Fråga 14, Lånestatistik](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2014%2C%20L%C3%A5nestatistik.sql)
+* [Fråga 14, Lånestatistik - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2014%2C%20L%C3%A5nestatistik.sql)
+
+* [Fråga 16, Fjärrlån](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2016%2C%20Fj%C3%A4rrl%C3%A5n.sql)
+* [Fråga 16, Fjärrlån - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2016%2C%20Fj%C3%A4rrl%C3%A5n.sql)
+
+* [Fråga 19, Aktiva låntagare](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik/Fr%C3%A5ga%2019%2C%20Aktiva%20l%C3%A5ntagare.sql)
+* [Fråga 19, Aktiva låntagare - kommunvis](https://github.com/koha-se/Rapporter/blob/main/Rapporter%20som%20kr%C3%A4ver%20anpassning/Bibliotek%20Mellansj%C3%B6/KB-statistik%2C%20kommunvis/Fr%C3%A5ga%2019%2C%20Aktiva%20l%C3%A5ntagare.sql)
