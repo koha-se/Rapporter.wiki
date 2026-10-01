@@ -16,15 +16,11 @@ Författarfonden har skapat script för vidarebearbetning av resultatet från de
 > - biblioitems.editionstatement ska vara knutet till Marcfält 250$a
 > - biblio.copyrightdate ska vara knutet till Marcfälten 260$c och 264$c
 
-
-
-
-
 ### [Rapport #1 - Författarfonden, antal utlån](https://github.com/koha-se/Rapporter/blob/main/F%C3%B6rfattarfonden/F%C3%B6rfattarfonden%2C%20antal%20utl%C3%A5n.sql)
 
 ### [Rapport #2 - Författarfonden, antal referensexemplar](https://github.com/koha-se/Rapporter/blob/main/F%C3%B6rfattarfonden/F%C3%B6rfattarfonden%2C%20antal%20referensexemplar.sql)
 
-# Nyckeltal för samlingar - Bibliotek Mellansjö
+# Nyckeltal för samlingar (Bibliotek Mellansjö)
 
 ### [Nyttjandegrad](https://github.com/koha-se/Rapporter/blob/main/Nyckeltal%20f%C3%B6r%20samlingar%20-%20Bibliotek%20Mellansj%C3%B6/Nyttjandegrad.sql)
 Nyttjandegrad=Lån per exemplar under det senaste året.
@@ -46,12 +42,11 @@ Hur många låntagare använder andra bibliotek än sitt hembibliotek, och hur m
 ### [Låntagarrörlighet med postnummer](https://github.com/koha-se/Rapporter/blob/main/L%C3%A5ntagarr%C3%B6rlighet/L%C3%A5ntagarr%C3%B6rlighet%20med%20postnummer.sql)
 Samma som ovan, men sorterat på låntagarens postnummer så man kan se vilka områden man täcker in.
 
-# Cirkulation - Stockholms universitetsbibliotek
+# Cirkulation (Stockholms universitetsbibliotek)
 
 ### [Antal lån via utlåningsmaskin](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20l%C3%A5n%20via%20utl%C3%A5ningsmaskin.sql)
 > [!IMPORTANT]
 > Kräver att man har aktiverat [loggning för cirkulation](https://koha-community.org/manual/latest/en/html/logspreferences.html#issuelog). 
-
 
 ### [Material under transport](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Material%20under%20transport.sql)
 
@@ -67,7 +62,7 @@ Väldigt tung och långsam fråga!
 ### [Antal utlån per år av böcker på nationella minoritetsspråk](https://github.com/koha-se/Rapporter/blob/main/Cirkulation%20-%20Stockholms%20universitetsbibliotek/Antal%20utl%C3%A5n%20per%20%C3%A5r%20av%20b%C3%B6cker%20p%C3%A5%20nationella%20minoritetsspr%C3%A5k.sql)
 Väldigt tung och långsam fråga!
 
-# Samlingar - Stockholms universitetsbibliotek
+# Samlingar (Stockholms universitetsbibliotek)
 
 > [!NOTE]
 > Man kan behöva ändra frågorna utifrån egna behov. Exempelvis: LibrisID - strängen funkar om man har LibrisID i 035. Har man LibrisID i 001 behöver man ändra samt då också ta bort: `and contains(text(), "LIBRIS")`
