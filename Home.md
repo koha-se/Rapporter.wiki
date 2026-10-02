@@ -77,6 +77,24 @@ Väldigt tung och långsam fråga!
 
 ### [Material utlånat mellan vissa datum](https://github.com/koha-se/Rapporter/blob/main/Samlingar%20-%20Stockholms%20universitetsbibliotek/Material%20utl%C3%A5nat%20mellan%20vissa%20datum.sql)
 
+# Skapa länkar i rapporter
+
+### Katalogposter
+
+#### [Länk till katalogpost](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Katalogpost.sql)
+
+### Exemplar
+
+### Låntagarkonton
+
+### Reservationer
+
+### Sökning
+
+### Externa tjänster
+
+
+
 # Rapporter som behöver anpassas innan man kan använda dem
 
 > [!WARNING]
