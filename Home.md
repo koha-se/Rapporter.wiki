@@ -83,17 +83,62 @@ Väldigt tung och långsam fråga!
 
 #### [Länk till katalogpost](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Katalogpost.sql)
 
+#### [Redigera katalogpost](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Katalogpost%20redigera.sql)
+
+#### [Redigera katalogpost, öppna flik 9](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Katalogpost%20redigera%2C%20flik%209.sql)
+> [!NOTE]
+> Byt flik genom att ändra `#tab9XX_panel` till `#tab0XX_panel`, `#tab1XX_panel` etc.
+
+#### [Redigera katalogpost, spara med bibliografisk ramverk](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Katalogpost%20redigera%2C%20bibliografiskt%20ramverk.sql)
+> [!NOTE]
+> Välj vilket ramverk som ska användas genom att redigera `&frameworkcode=VR`. I detta fall är `VR` ramverkets kod. 
+
 ### Exemplar
+
+#### [Redigera exemplar](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Exemplarpost%2C%20redigera.sql)
+
+#### [Exemplar, status med mera](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Exemplarpost%2C%20status%20med%20mera.sql)
+
+#### [Flytta exemplar till annan katalogpost](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Exemplarpost%2C%20flytta%20exemplar%20till%20annan%20katalogpost.sql)
+> [!NOTE]
+> Katalogpostens biblionummer måste läggas in i koden: `biblionumber=309518`.
+
 
 ### Låntagarkonton
 
+#### [Länk till låntagarkonto](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost.sql)
+
+#### [Låntagare, fliken "Låna ut"](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20utl%C3%A5ning.sql)
+
+#### [Låntagare, fliken "Meddelanden"](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20skickade%20meddelanden.sql)
+
+#### [Låntagare, fliken "Avgifter"](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20avgifter.sql)
+
+#### [Låntagare, fliken "Lånehistorik"](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20l%C3%A5nehistorik.sql)
+
+#### [Låntagare, begränsningar](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20begr%C3%A4nsningar.sql)
+
+#### [Låntagare, betala förseningsavgift](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20betala%20avgift.sql)
+
+#### [Låntagare, skriv av avgift](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20skriv%20av%20avgift.sql)
+
+#### [Radera låntagare](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/L%C3%A5ntagarpost%2C%20radera%20konto.sql)
+
 ### Reservationer
 
-### Sökning
+#### [Pausa/återuppta reservation](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Reservation%2C%20pausa%20och%20%C3%A5teruppta.sql)
+
+### Katalogsökning
+
+#### [Sökning efter andra titlar av samma författare](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/S%C3%B6kning%2C%20andra%20titlar%20av%20f%C3%B6rfattare.sql)
 
 ### Externa tjänster
 
+#### [Söka telefonnummer i Eniro](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Eniro%2C%20sl%C3%A5%20upp%20telefonnummer.sql)
 
+#### [Sökning i Libris webbsök](https://github.com/koha-se/Rapporter/blob/main/Skapa%20l%C3%A4nkar%20i%20rapporter/Libris%20webbs%C3%B6k.sql)
+> [!NOTE]
+> Fungerar endast om man har LibrisID i fält 035
 
 # Rapporter som behöver anpassas innan man kan använda dem
 
